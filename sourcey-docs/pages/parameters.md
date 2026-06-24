@@ -9,7 +9,7 @@ This page documents request binding markers: `Path`, `Query`, `Body`, `Form`,
 
 ## Prerequisites
 
-Read [Public API](/en/dev/api#binding). Markers are needed when inference is
+Read [Public API](https://quater.devilsautumn.com/en/dev/api#binding). Markers are needed when inference is
 not enough, or when you want aliases and schema descriptions.
 
 ```python
@@ -278,6 +278,6 @@ Expected body:
 
 ## Also See
 
-- [Public API](/en/dev/api#binding): binding order and mental model.
-- [Actions and CLI](/en/dev/actions#argument-binding): marker behavior in CLI.
-- [MCP](/en/dev/mcp#tool-schemas): marker behavior in tool schemas.
+- [Public API](https://quater.devilsautumn.com/en/dev/api#binding): binding order and mental model.
+- [Actions and CLI](https://quater.devilsautumn.com/en/dev/actions#argument-binding): marker behavior in CLI.
+- [MCP](https://quater.devilsautumn.com/en/dev/mcp#tool-schemas): marker behavior in tool schemas.

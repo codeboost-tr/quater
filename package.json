@@ -10,7 +10,9 @@
     "docs:build": "npm run docs:build:dev",
     "docs:build:dev": "npm run docs:reference:check && vitepress build docs",
     "docs:build:site": "node scripts/build-docs-site.mjs",
-    "docs:preview": "vitepress preview docs --host 127.0.0.1"
+    "docs:preview": "vitepress preview docs --host 127.0.0.1",
+    "docs:sourcey:build": "sourcey build -c sourcey-docs",
+    "docs:sourcey:dev": "sourcey dev -c sourcey-docs"
   },
   "overrides": {
     "vite": "^7.3.5",
