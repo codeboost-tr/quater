@@ -9,7 +9,7 @@ signed cookies.
 
 ## Prerequisites
 
-Read [Security](/en/dev/security). Auth hooks are your application policy;
+Read [Security](https://quater.devilsautumn.com/en/dev/security). Auth hooks are your application policy;
 Quater only defines when they run and what they receive.
 
 ```python
@@ -231,6 +231,6 @@ Raises `ImproperlyConfigured` if secrets are empty.
 
 ## Also See
 
-- [Security](/en/dev/security): auth ordering across surfaces.
-- [MCP](/en/dev/mcp#auth-layering): tool-call auth sequence.
-- [Actions and CLI](/en/dev/actions#approval): dry-run and approval flow.
+- [Security](https://quater.devilsautumn.com/en/dev/security): auth ordering across surfaces.
+- [MCP](https://quater.devilsautumn.com/en/dev/mcp#auth-layering): tool-call auth sequence.
+- [Actions and CLI](https://quater.devilsautumn.com/en/dev/actions#approval): dry-run and approval flow.

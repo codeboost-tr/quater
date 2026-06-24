@@ -8,8 +8,8 @@ This reference documents every public symbol exported from `quater`.
 
 ## Prerequisites
 
-Use this section after reading [Quickstart](/en/dev/quickstart) and
-[Public API](/en/dev/api). The reference tells you exact names and defaults;
+Use this section after reading [Quickstart](https://quater.devilsautumn.com/en/dev/quickstart) and
+[Public API](https://quater.devilsautumn.com/en/dev/api). The reference tells you exact names and defaults;
 the guides show how to design an app.
 
 ## Public Imports
@@ -29,7 +29,7 @@ Public symbols:
 | Responses | [`Response`](./responses#symbol-response), [`JSONResponse`](./responses#symbol-jsonresponse), [`TextResponse`](./responses#symbol-textresponse), [`HTMLResponse`](./responses#symbol-htmlresponse), [`BytesResponse`](./responses#symbol-bytesresponse), [`StreamResponse`](./responses#symbol-streamresponse), [`RedirectResponse`](./responses#symbol-redirectresponse), [`EmptyResponse`](./responses#symbol-emptyresponse) |
 | Auth | [`AuthConfig`](./auth#symbol-authconfig), [`AuthContext`](./auth#symbol-authcontext), [`ApprovalRequest`](./auth#symbol-approvalrequest), [`ActionApproval`](./auth#symbol-actionapproval), [`HTTPError`](./auth#symbol-httperror), [`ImproperlyConfigured`](./auth#symbol-improperlyconfigured), [`SignedCookieSigner`](./auth#symbol-signedcookiesigner) |
 | Observability | [`AccessLogEvent`](./observability#symbol-accesslogevent), [`AccessLogHook`](./observability#symbol-accessloghook), [`ToolAuditEvent`](./observability#symbol-toolauditevent) |
-| Testing | [`TestClient`](./testing#symbol-testclient), [`MCPTestClient`](./testing#symbol-mcptestclient), [`TestResponse`](./testing#symbol-testresponse) |
+| Testing | [`TestClient`](./testing#symbol-testclient), [`MCPTestClient`](./testing#symbol-mcptestclient), [`CliTestClient`](./testing#symbol-clitestclient), [`TestResponse`](./testing#symbol-testresponse) |
 
 ## Pages
 
@@ -53,6 +53,6 @@ on it.
 
 ## Also See
 
-- [Stability](/en/dev/stability): version pinning and upgrade expectations.
-- [Public API](/en/dev/api): human explanation before the reference.
-- [Quickstart](/en/dev/quickstart): first working app.
+- [Stability](https://quater.devilsautumn.com/en/dev/stability): version pinning and upgrade expectations.
+- [Public API](https://quater.devilsautumn.com/en/dev/api): human explanation before the reference.
+- [Quickstart](https://quater.devilsautumn.com/en/dev/quickstart): first working app.

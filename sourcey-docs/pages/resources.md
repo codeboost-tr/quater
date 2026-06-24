@@ -8,7 +8,7 @@ This page documents `Resource`, the scoped injection primitive.
 
 ## Prerequisites
 
-Read [Resources and Injection](/en/dev/resources). Use `Resource` for
+Read [Resources and Injection](https://quater.devilsautumn.com/en/dev/resources). Use `Resource` for
 app-owned values that should not come from HTTP, MCP, or CLI arguments.
 
 ```python
@@ -83,7 +83,7 @@ async def get_order(order_id: str, session: SessionDep) -> dict[str, str]:
 
 A parameter may name a resource in `inject` or in its annotation, but not both,
 and a `Resource` cannot be used as a parameter default. See
-[Two ways to wire a resource](/en/dev/resources#two-ways-to-wire-a-resource).
+[Two ways to wire a resource](https://quater.devilsautumn.com/en/dev/resources#two-ways-to-wire-a-resource).
 
 ## Provider Forms
 
@@ -143,6 +143,6 @@ not create separate function/request teardown boundaries.
 
 ## Also See
 
-- [Resources and Injection](/en/dev/resources): full lifecycle and examples.
+- [Resources and Injection](https://quater.devilsautumn.com/en/dev/resources): full lifecycle and examples.
 - [Reference: Application](./application#symbol-quater): `inject` route option.
-- [Testing](/en/dev/testing#resources): testing resource cleanup.
+- [Testing](https://quater.devilsautumn.com/en/dev/testing#resources): testing resource cleanup.

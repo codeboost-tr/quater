@@ -9,7 +9,7 @@ This page documents `TestClient`, `TestResponse`, `MCPTestClient`, and
 
 ## Prerequisites
 
-Read [Testing Quater Apps](/en/dev/testing). The clients are async and work
+Read [Testing Quater Apps](https://quater.devilsautumn.com/en/dev/testing). The clients are async and work
 well with [pytest-asyncio](https://pytest-asyncio.readthedocs.io/).
 
 ```python
@@ -207,7 +207,7 @@ payload instead of running the handler.
 
 ## Also See
 
-- [Testing Quater Apps](/en/dev/testing): examples across auth, resources,
+- [Testing Quater Apps](https://quater.devilsautumn.com/en/dev/testing): examples across auth, resources,
   cookies, streams, and MCP.
 - [Reference: Request](./request): request object created by the client.
 - [Reference: Responses](./responses): response conversion used in tests.

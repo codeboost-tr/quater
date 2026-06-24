@@ -9,7 +9,7 @@ from handlers.
 
 ## Prerequisites
 
-Read [Public API](/en/dev/api#binding) for binding rules. Use `Request` when
+Read [Public API](https://quater.devilsautumn.com/en/dev/api#binding) for binding rules. Use `Request` when
 you need headers, cookies, raw body access, auth, state, or call-source context.
 
 ```python
@@ -333,6 +333,6 @@ async def get_order(order_id: str, request: Request) -> dict[str, object]:
 
 ## Also See
 
-- [Public API](/en/dev/api#request-and-context): usage patterns.
-- [Security](/en/dev/security): request id validation and access logs.
-- [Testing](/en/dev/testing): constructing requests through `TestClient`.
+- [Public API](https://quater.devilsautumn.com/en/dev/api#request-and-context): usage patterns.
+- [Security](https://quater.devilsautumn.com/en/dev/security): request id validation and access logs.
+- [Testing](https://quater.devilsautumn.com/en/dev/testing): constructing requests through `TestClient`.

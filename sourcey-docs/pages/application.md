@@ -9,8 +9,8 @@ This page documents `Quater`, `RouteGroup`, `AppConfig`, `CORSConfig`, and
 
 ## Prerequisites
 
-Read [Public API](/en/dev/api) for the route model and
-[Deployment](/en/dev/deployment) for production settings.
+Read [Public API](https://quater.devilsautumn.com/en/dev/api) for the route model and
+[Deployment](https://quater.devilsautumn.com/en/dev/deployment) for production settings.
 
 ```python
 from quater import AppConfig, CORSConfig, Quater, RouteGroup, __version__
@@ -353,6 +353,6 @@ Expected output:
 
 ## Also See
 
-- [Public API](/en/dev/api): usage examples for these objects.
-- [Security](/en/dev/security): host, CORS, and production defaults.
-- [Deployment](/en/dev/deployment): server options and production checks.
+- [Public API](https://quater.devilsautumn.com/en/dev/api): usage examples for these objects.
+- [Security](https://quater.devilsautumn.com/en/dev/security): host, CORS, and production defaults.
+- [Deployment](https://quater.devilsautumn.com/en/dev/deployment): server options and production checks.
